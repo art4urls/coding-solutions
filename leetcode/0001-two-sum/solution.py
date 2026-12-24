@@ -1,7 +1,7 @@
 # 1. Two Sum — LeetCode (Easy)
 # Topics: Array, Hash Table
 # Link: https://leetcode.com/problems/two-sum/
-# Accepted: 2026-12-24 · Runtime 2 ms · Memory 20.4 MB
+# Accepted: 2026-12-24 · Runtime 1 ms · Memory 20.4 MB
 # Language: Python3 · Synced by AlgoTide
 
 class Solution:

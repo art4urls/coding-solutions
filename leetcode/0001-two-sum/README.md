@@ -7,7 +7,7 @@
 | Topics | Array, Hash Table |
 | Link | https://leetcode.com/problems/two-sum/ |
 | Last accepted | 2026-12-24 |
-| Runtime | 2 ms |
+| Runtime | 1 ms |
 | Memory | 20.4 MB |
 | Language | Python3 |
 
