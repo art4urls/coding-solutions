@@ -1,7 +1,7 @@
 # 6. Zigzag Conversion — LeetCode (Medium)
 # Topics: String
 # Link: https://leetcode.com/problems/zigzag-conversion/
-# Accepted: 2026-01-06 · Runtime 10 ms · Memory 19.4 MB
+# Accepted: 2026-12-24 · Runtime 12 ms · Memory 19.2 MB
 # Language: Python3 · Synced by AlgoTide
 
 class Solution:
